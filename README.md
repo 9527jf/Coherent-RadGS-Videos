@@ -2,7 +2,7 @@
 
 Coherent-RadGS estimates the change in integrated lung lesion attenuation during radiotherapy from a planning CT, its lesion contour, and sparse follow-up kV projections. Respiratory motion changes the X-ray path through nearby tissue and can mask a true decrease in lesion attenuation even when the lesion is accurately localized.
 
-[Supplementary videos S1–S4](#supplementary-videos) · [Public data sources](#public-data-sources)
+[Supplementary figures](#supplementary-figures) · [Supplementary videos S1–S4](#supplementary-videos) · [Public data sources](#public-data-sources)
 
 ## How motion affects the attenuation estimate
 
@@ -17,6 +17,16 @@ The planning CT and lesion contour were cropped and annotated from Hugo et al., 
 ![Four panels compare reconstruction errors across scan arcs, predicted risk against voxel reconstruction error, responses to imposed attenuation changes, and the effect of the sign of motion bias.](figures/fig_en_lidc.png)
 
 **Manuscript Figure 4.** In ten LIDC-IDRI cases, four changes in attenuation were imposed on real lung nodules. A risk score computed before reconstruction was positively associated with the quantification error of the voxel-based method Voxel-ADRIC (Spearman ρ = 0.634 across 30 patient–arc combinations). Coherent-RadGS had lower mean error with the wide arc than with either narrow arc. The predicted ordering of the two narrow arcs did not hold for Coherent-RadGS.
+
+## Supplementary figures
+
+<a href="figures/fig_s4b_signed_bias.png"><img src="figures/fig_s4b_signed_bias.png" width="520" alt="Predicted versus measured signed bias for lesions in the central lung and near the pleura under first-order deformation."></a>
+
+**Figure S-4(b).** Predicted and measured signed attenuation biases were positively correlated in the first-order deformation model (Spearman ρ = 0.559 across 90 runs from 15 patients). The median within-patient correlation was 0.714.
+
+<a href="figures/fig_s3b_nested_views.png"><img src="figures/fig_s3b_nested_views.png" width="520" alt="Effective information and mean absolute error for six cases reconstructed with nested sets of 3, 6, 12 and 24 views."></a>
+
+**Figure S-3(b).** Effective information increased with added views in all six cases. From 12 to 24 views, mean absolute error fell slightly for the five larger lesions but rose from 6.75 to 8.97 percentage points across all six when the 0.64 cm³ nodule crossed the detection threshold.
 
 ## Supplementary videos
 
