@@ -2,6 +2,8 @@
 
 Coherent-RadGS estimates the change in integrated lung lesion attenuation during radiotherapy from a planning CT, its lesion contour, and sparse follow-up kV projections. Respiratory motion changes the X-ray path through nearby tissue and can mask a true decrease in lesion attenuation even when the lesion is accurately localized.
 
+**Code availability.** We will make the Coherent-RadGS source code publicly available upon acceptance of the manuscript.
+
 [Supplementary figures](#supplementary-figures) · [Risk score formulas](preacquisition-risk.md) · [Supplementary videos S1–S4](#supplementary-videos) · [Public data sources](#public-data-sources)
 
 ## How motion affects the attenuation estimate
